@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qeydiyyat — Asgerzadeh Code Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">💻 Asgerzadeh Code Academy</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Ana</a></li>
+                <li><a href="kurslar.html">Kurslar</a></li>
+                <li><a href="reyler.html">Rəylər</a></li>
+                <li><a href="qeydiyyat.html" class="active">Qeydiyyat</a></li>
+                <li><a href="elaqe.html">Əlaqə</a></li>
+                <li><button id="themeBtn" class="theme" aria-label="Rejimi dəyiş">🌓</button></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h1>Kursa Qeydiyyat</h1>
+        <p>Formu doldurun, biz sizinlə əlaqə saxlayacağıq</p>
+    </section>
+
+    <section class="qeydiyyat">
+        <form class="qeydiyyat-form" id="qeydiyyatForm" novalidate>
+            <div class="form-group">
+                <label for="ad">Adınız</label>
+                <input type="text" id="ad" placeholder="Adınızı yazın" required>
+            </div>
+            <div class="form-group">
+                <label for="telefon">Telefon</label>
+                <input type="tel" id="telefon" placeholder="+994 XX XXX XX XX" required>
+            </div>
+            <div class="form-group">
+                <label for="tarix">Başlama tarixi</label>
+                <input type="date" id="tarix" required>
+            </div>
+            <div class="form-group">
+                <label for="saat">Əlverişli saat</label>
+                <input type="time" id="saat" required>
+            </div>
+            <div class="form-group">
+                <label for="kurs">Kurs</label>
+                <select id="kurs" required>
+                    <option value="">Seçin</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="format">Təlim formatı</label>
+                <select id="format" required>
+                    <option value="">Seçin</option>
+                    <option value="eyani">Əyani</option>
+                    <option value="onlayn">Onlayn</option>
+                    <option value="qarisiq">Qarışıq</option>
+                </select>
+            </div>
+            <div class="form-group full">
+                <label for="qeyd">Əlavə qeyd (istəyə bağlı)</label>
+                <textarea id="qeyd" rows="3" placeholder="Xüsusi istəyiniz varsa yazın..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-submit">Qeydiyyatdan Keç</button>
+        </form>
+        <div class="form-message" id="formMessage"></div>
+    </section>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> Asgerzadeh Code Academy. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

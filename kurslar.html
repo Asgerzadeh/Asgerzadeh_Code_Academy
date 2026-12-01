@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurslar — Asgerzadeh Code Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">💻 Asgerzadeh Code Academy</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Ana</a></li>
+                <li><a href="kurslar.html" class="active">Kurslar</a></li>
+                <li><a href="reyler.html">Rəylər</a></li>
+                <li><a href="qeydiyyat.html">Qeydiyyat</a></li>
+                <li><a href="elaqe.html">Əlaqə</a></li>
+                <li><button id="themeBtn" class="theme" aria-label="Rejimi dəyiş">🌓</button></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h1>Kurslarımız</h1>
+        <p>Sizə uyğun istiqaməti seçin</p>
+    </section>
+
+    <section class="kurs">
+        <div class="kurs-tabs">
+            <button class="tab-btn active" data-tab="proqram">Proqramlaşdırma</button>
+            <button class="tab-btn" data-tab="ofis">Ofis Proqramları</button>
+            <button class="tab-btn" data-tab="dizayn">Dizayn</button>
+            <button class="tab-btn" data-tab="sebeke">Şəbəkə</button>
+        </div>
+
+        <p class="hint">Kursun üzərinə bas, keçəcəyimiz mövzuları gör.</p>
+
+        <div class="kurs-grid active" data-content="proqram"></div>
+        <div class="kurs-grid" data-content="ofis"></div>
+        <div class="kurs-grid" data-content="dizayn"></div>
+        <div class="kurs-grid" data-content="sebeke"></div>
+    </section>
+
+    <section class="cedvel">
+        <h2>Dərs cədvəli</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kurs</th>
+                        <th>Günlər</th>
+                        <th>Saat</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <div class="modal" id="modal" hidden>
+        <div class="box">
+            <button class="close" id="close" aria-label="Bağla">✕</button>
+            <h3 id="mTitle"></h3>
+            <p class="meta" id="mMeta"></p>
+            <h4>Mövzular</h4>
+            <ul id="mList"></ul>
+            <a href="qeydiyyat.html" class="btn" id="mBtn">Bu kursa yazıl</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> Asgerzadeh Code Academy. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
